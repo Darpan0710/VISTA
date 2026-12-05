@@ -2,6 +2,8 @@
 
 > Explore India's cities. Discover hidden places. Complete quests. Experience culture through exploration and play.
 
+**🚀 Live Demo:** [https://vista-questtrail.vercel.app/](https://vista-questtrail.vercel.app/)
+
 VISTA (QuestTrail) is an interactive, gamified cultural tourism platform designed to make exploring Indian cities more engaging. It combines location-based discovery, city guides, quests, quizzes, and progression mechanics to turn everyday exploration into an adventure.
 
 Instead of simply browsing destinations, users can discover places, complete challenges, earn XP, and track their exploration progress.
@@ -57,8 +59,6 @@ Instead of simply browsing destinations, users can discover places, complete cha
 
 ## 🏙️ Project Data
 
-The current application includes:
-
 | Data | Count |
 |---|---:|
 | Indian cities | 11 |
@@ -100,9 +100,6 @@ These counts represent the data verified during the project audit.
 ## 🚀 Getting Started
 
 ### Prerequisites
-
-Make sure you have:
-
 - Node.js 20 or later
 - npm
 - Git
@@ -161,7 +158,9 @@ npm run preview
 
 ## ☁️ Deployment
 
-VISTA is configured for deployment on **Vercel**.
+VISTA is deployed on **Vercel**.
+
+**Live Application:** https://vista-questtrail.vercel.app/
 
 ### Deployment Configuration
 
@@ -174,20 +173,6 @@ VISTA is configured for deployment on **Vercel**.
 | Production Branch | `main` |
 
 The repository includes a `vercel.json` configuration for SPA routing, allowing application routes to work correctly when opened directly or refreshed.
-
-### Deployment Workflow
-
-```text
-Local Development
-       ↓
-Git & GitHub
-       ↓
-VISTA Repository
-       ↓
-Vercel Build
-       ↓
-Production Deployment
-```
 
 ---
 
