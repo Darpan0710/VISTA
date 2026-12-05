@@ -1,0 +1,7 @@
+{
+  "name": "VISTA — Don't just visit a city. Play it.",
+  "description": "VISTA — Don't just visit a city. Play it. A gamified cultural tourism adventure across India.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
+
